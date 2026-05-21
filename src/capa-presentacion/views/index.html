@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hotel Reservas Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="hr-navbar"></div>
+
+  <section class="hr-hero">
+    <div class="container">
+      <div class="row"><div class="col-lg-8">
+        <span class="hr-badge-tipo mb-3 d-inline-block" style="background:rgba(212,168,87,.2);color:#f0c474">Sistema de reservas hoteleras</span>
+        <h1 class="mt-3">Una estancia inolvidable<br>te espera.</h1>
+        <p class="lead mt-3">Reserva tu habitacion en simples pasos con nuestro asistente guiado.
+          Validacion en tiempo real, calculo automatico de precio y confirmacion inmediata.</p>
+        <div class="d-flex gap-2 mt-4 flex-wrap">
+          <a href="/catalogo" class="btn btn-hr-primary"><i class="fa-solid fa-bed me-1"></i> Ver habitaciones</a>
+          <a href="/registro" class="btn btn-hr-accent"><i class="fa-solid fa-user-plus me-1"></i> Crear cuenta</a>
+        </div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="hr-card h-100 p-4">
+          <i class="fa-solid fa-layer-group fs-3" style="color:var(--hr-primary)"></i>
+          <h5 class="mt-3 fw-bold">Arquitectura en 3 capas</h5>
+          <p class="text-muted mb-0">Presentacion, logica de negocio y datos perfectamente separadas para un sistema mantenible y escalable.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="hr-card h-100 p-4">
+          <i class="fa-solid fa-cubes-stacked fs-3" style="color:var(--hr-primary)"></i>
+          <h5 class="mt-3 fw-bold">Patron Builder</h5>
+          <p class="text-muted mb-0">Construye tu reserva paso a paso con validacion incremental y feedback visual inmediato en cada decision.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="hr-card h-100 p-4">
+          <i class="fa-solid fa-shield-halved fs-3" style="color:var(--hr-primary)"></i>
+          <h5 class="mt-3 fw-bold">Autenticacion segura</h5>
+          <p class="text-muted mb-0">JWT + bcrypt, roles diferenciados de cliente y administrador, cookies httpOnly y validaciones server-side.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="hr-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="/js/app.js"></script>
+  <script>montarNavbar('inicio'); montarFooter();</script>
+</body>
+</html>

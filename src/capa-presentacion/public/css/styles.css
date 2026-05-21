@@ -1,0 +1,175 @@
+/* ============================================================
+   Hotel Reservas Pro - Estilos globales
+   ============================================================ */
+:root {
+  --hr-primary: #0d6b6b;
+  --hr-primary-dark: #074f4f;
+  --hr-accent: #d4a857;
+  --hr-bg: #f7f6f2;
+  --hr-card: #ffffff;
+  --hr-text: #1f2937;
+  --hr-muted: #6b7280;
+  --hr-border: #e5e7eb;
+  --hr-success: #10b981;
+  --hr-danger: #ef4444;
+}
+
+html, body { height: 100%; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--hr-bg);
+  color: var(--hr-text);
+}
+
+/* ---------- Navbar ---------- */
+.hr-navbar {
+  background: #fff;
+  border-bottom: 1px solid var(--hr-border);
+  padding: .85rem 0;
+  box-shadow: 0 1px 0 rgba(0,0,0,.02);
+}
+.hr-navbar .navbar-brand {
+  font-weight: 700;
+  color: var(--hr-primary) !important;
+  letter-spacing: -.01em;
+}
+.hr-navbar .navbar-brand i { color: var(--hr-accent); }
+.hr-navbar .nav-link { color: var(--hr-text) !important; font-weight: 500; }
+.hr-navbar .nav-link.active { color: var(--hr-primary) !important; }
+
+/* ---------- Botones ---------- */
+.btn-hr-primary {
+  background: var(--hr-primary); color: #fff; border: none;
+  padding: .65rem 1.4rem; border-radius: .55rem; font-weight: 600;
+  transition: background .15s ease;
+}
+.btn-hr-primary:hover { background: var(--hr-primary-dark); color: #fff; }
+.btn-hr-outline {
+  border: 1px solid var(--hr-primary); color: var(--hr-primary);
+  background: transparent; padding: .6rem 1.3rem; border-radius: .55rem; font-weight: 600;
+}
+.btn-hr-outline:hover { background: var(--hr-primary); color: #fff; }
+.btn-hr-accent {
+  background: var(--hr-accent); color: #1a1a1a; border: none;
+  padding: .65rem 1.4rem; border-radius: .55rem; font-weight: 600;
+}
+
+/* ---------- Hero ---------- */
+.hr-hero {
+  position: relative; min-height: 78vh;
+  background:
+    linear-gradient(135deg, rgba(7,79,79,.78), rgba(20,20,20,.55)),
+    url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920') center/cover;
+  color: #fff; display: flex; align-items: center;
+}
+.hr-hero h1 {
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 700; line-height: 1.1; letter-spacing: -.02em;
+}
+.hr-hero p.lead { color: rgba(255,255,255,.85); max-width: 620px; }
+
+/* ---------- Cards ---------- */
+.hr-card {
+  background: var(--hr-card);
+  border: 1px solid var(--hr-border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.hr-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px -15px rgba(0,0,0,.15);
+}
+.hr-card img.card-cover {
+  width: 100%; height: 220px; object-fit: cover;
+}
+.hr-card .card-body { padding: 1.1rem 1.2rem 1.3rem; }
+.hr-badge-tipo {
+  background: rgba(13,107,107,.1); color: var(--hr-primary);
+  font-size: .72rem; font-weight: 600; padding: .25rem .55rem; border-radius: 999px;
+  text-transform: uppercase; letter-spacing: .04em;
+}
+.hr-price { color: var(--hr-primary); font-weight: 700; font-size: 1.25rem; }
+.hr-price small { color: var(--hr-muted); font-weight: 400; font-size: .8rem; }
+
+/* ---------- Forms ---------- */
+.hr-input-group { margin-bottom: 1.1rem; }
+.hr-input-group label { font-weight: 600; font-size: .9rem; margin-bottom: .35rem; }
+.form-control:focus {
+  border-color: var(--hr-primary);
+  box-shadow: 0 0 0 .15rem rgba(13,107,107,.15);
+}
+.error-message {
+  color: var(--hr-danger); font-size: .82rem; margin-top: .25rem;
+  display: none;
+}
+.is-invalid + .error-message { display: block; }
+
+/* ---------- Auth pages ---------- */
+.hr-auth-wrap {
+  min-height: calc(100vh - 70px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem 1rem;
+}
+.hr-auth-card {
+  width: 100%; max-width: 460px;
+  background: #fff; border-radius: 16px;
+  border: 1px solid var(--hr-border);
+  padding: 2.2rem 2rem;
+  box-shadow: 0 20px 50px -25px rgba(0,0,0,.15);
+}
+.hr-auth-card h2 { font-weight: 700; margin-bottom: .25rem; }
+.hr-auth-card .subtitle { color: var(--hr-muted); margin-bottom: 1.5rem; }
+
+/* ---------- Wizard ---------- */
+.wizard-progress {
+  display: flex; gap: .5rem; margin-bottom: 2rem;
+}
+.wizard-progress .step {
+  flex: 1; padding: .85rem .5rem; text-align: center;
+  border-radius: 10px; background: #fff;
+  border: 1px solid var(--hr-border);
+  font-size: .85rem; font-weight: 600; color: var(--hr-muted);
+  position: relative;
+}
+.wizard-progress .step.active {
+  background: var(--hr-primary); color: #fff; border-color: var(--hr-primary);
+}
+.wizard-progress .step.done {
+  background: rgba(13,107,107,.1); color: var(--hr-primary); border-color: rgba(13,107,107,.2);
+}
+.wizard-progress .step .num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(255,255,255,.2); margin-right: .4rem; font-weight: 700;
+}
+.wizard-step { display: none; }
+.wizard-step.active { display: block; }
+
+.summary-box {
+  position: sticky; top: 1rem;
+  background: #fff; border: 1px solid var(--hr-border);
+  border-radius: 14px; padding: 1.4rem;
+}
+.summary-box h5 { font-weight: 700; margin-bottom: 1rem; }
+.summary-line { display: flex; justify-content: space-between; padding: .35rem 0; font-size: .92rem; }
+.summary-line.total { border-top: 1px dashed var(--hr-border); margin-top: .5rem; padding-top: .8rem;
+  font-weight: 700; font-size: 1.1rem; color: var(--hr-primary); }
+
+/* ---------- Status badges ---------- */
+.estado { font-size: .72rem; font-weight: 700; padding: .25rem .6rem; border-radius: 999px; text-transform: uppercase; }
+.estado.pendiente  { background: #fef3c7; color: #92400e; }
+.estado.confirmada { background: #d1fae5; color: #065f46; }
+.estado.cancelada  { background: #fee2e2; color: #991b1b; }
+.estado.completada { background: #dbeafe; color: #1e40af; }
+
+.empty-state {
+  text-align: center; padding: 3rem 1rem; color: var(--hr-muted);
+}
+.empty-state i { font-size: 3rem; color: var(--hr-border); margin-bottom: 1rem; }
+
+footer.hr-footer {
+  background: #0b1a1a; color: rgba(255,255,255,.7);
+  padding: 2.5rem 0; margin-top: 4rem;
+}
+footer.hr-footer a { color: rgba(255,255,255,.7); text-decoration: none; }
