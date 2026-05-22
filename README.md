@@ -1,4 +1,4 @@
-# 🏨 Hotel Reservas Pro
+# 🏨 BookingSoft
 
 Sistema de gestion de reservas hoteleras con **Arquitectura en Capas (3-Tier)** y **Patron de Diseno Builder**.
 

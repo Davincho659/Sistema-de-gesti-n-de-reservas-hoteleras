@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  SERVIDOR PRINCIPAL  -  Hotel Reservas Pro
+ *  SERVIDOR PRINCIPAL  -  BookingSoft
  *  Arquitectura en Capas (3-Tier)
  * ============================================================
  */
@@ -25,7 +25,7 @@ const PORT = process.env.PORT || 3000;
     app.listen(PORT, () => {
       console.log('');
       console.log('============================================');
-      console.log('🏨  HOTEL RESERVAS PRO');
+      console.log('🏨  BookingSoft');
       console.log(`🚀  Servidor corriendo en http://localhost:${PORT}`);
       console.log('============================================');
       console.log('👤 Admin:   admin@hotel.com   / admin123');

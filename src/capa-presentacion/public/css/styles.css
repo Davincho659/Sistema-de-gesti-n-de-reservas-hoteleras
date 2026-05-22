@@ -1,5 +1,5 @@
 /* ============================================================
-   Hotel Reservas Pro - Estilos globales
+   BookingSoft - Estilos globales
    ============================================================ */
 :root {
   --hr-primary: #0d6b6b;
@@ -173,3 +173,65 @@ footer.hr-footer {
   padding: 2.5rem 0; margin-top: 4rem;
 }
 footer.hr-footer a { color: rgba(255,255,255,.7); text-decoration: none; }
+
+/* ============================================================
+   RESPONSIVE / MOBILE
+   ============================================================ */
+.hr-navbar .navbar-toggler {
+  border: 1px solid var(--hr-border);
+  padding: .35rem .55rem;
+}
+.hr-navbar .navbar-toggler:focus { box-shadow: none; }
+.hr-navbar .navbar-collapse { flex-grow: 0; }
+
+@media (max-width: 991.98px) {
+  .hr-navbar .navbar-collapse {
+    margin-top: .75rem;
+    padding: .75rem;
+    background: #fff;
+    border: 1px solid var(--hr-border);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px -15px rgba(0,0,0,.1);
+  }
+  .hr-navbar .navbar-nav .nav-link {
+    padding: .55rem .75rem;
+    border-radius: 8px;
+  }
+  .hr-navbar .navbar-nav .nav-link.active {
+    background: rgba(13,107,107,.08);
+  }
+  .hr-navbar .nav-actions {
+    display: flex; gap: .5rem; flex-wrap: wrap;
+    margin-top: .5rem; padding-top: .75rem;
+    border-top: 1px solid var(--hr-border);
+  }
+  .hr-navbar .nav-actions .btn { flex: 1 1 auto; }
+}
+
+@media (max-width: 767.98px) {
+  .hr-hero { min-height: 60vh; padding: 3rem 0; text-align: center; }
+  .hr-hero .d-flex { justify-content: center; }
+  .hr-card img.card-cover { height: 180px; }
+  .hr-auth-card { padding: 1.5rem 1.25rem; border-radius: 12px; }
+  .summary-box { position: static; margin-top: 1rem; }
+  .wizard-progress { gap: .3rem; overflow-x: auto; flex-wrap: nowrap; padding-bottom: .5rem; }
+  .wizard-progress .step {
+    flex: 0 0 auto; min-width: 90px; font-size: .75rem; padding: .55rem .4rem;
+  }
+  .wizard-progress .step .num { width: 18px; height: 18px; font-size: .7rem; margin-right: .25rem; }
+  .kpi-card .val { font-size: 1.4rem; }
+  .modal-dialog { margin: .5rem; }
+  footer.hr-footer { text-align: center; padding: 2rem 0; }
+  footer.hr-footer .container { justify-content: center; }
+  .table { font-size: .85rem; }
+}
+
+@media (max-width: 575.98px) {
+  .hr-hero h1 { font-size: 1.85rem; }
+  .hr-hero .btn { width: 100%; }
+  .hr-auth-card h2 { font-size: 1.4rem; }
+  body { font-size: .95rem; }
+}
+
+/* Asegura que las tablas largas hagan scroll horizontal en mobile */
+.table-responsive { -webkit-overflow-scrolling: touch; }

@@ -1,5 +1,5 @@
 /* ============================================================
-   Hotel Reservas Pro - Cliente API + Sesion
+   BookingSoft - Cliente API + Sesion
    ============================================================ */
 const API = {
   async req(path, opts = {}) {
@@ -65,24 +65,29 @@ async function montarNavbar(active) {
   }
 
   const nav = `
-  <nav class="hr-navbar">
-    <div class="container d-flex align-items-center justify-content-between">
+  <nav class="hr-navbar navbar navbar-expand-lg">
+    <div class="container">
       <a class="navbar-brand fs-4 mb-0" href="/">
-        <i class="fa-solid fa-hotel me-1"></i> Hotel Reservas <span style="color:var(--hr-accent)">Pro</span>
+        <i class="fa-solid fa-hotel me-1"></i> Booking  <span style="color:var(--hr-accent)">Soft</span>
       </a>
-      <ul class="nav d-none d-md-flex align-items-center gap-1">
-        ${links.map(l => `<li class="nav-item"><a class="nav-link ${active===l.key?'active':''}" href="${l.href}">${l.label}</a></li>`).join('')}
-      </ul>
-      <div class="d-flex align-items-center gap-2">
-        ${usuario ? `
-          <span class="d-none d-md-inline text-muted small">
-            <i class="fa-regular fa-circle-user me-1"></i>${usuario.nombre}
-          </span>
-          <button class="btn btn-hr-outline btn-sm" onclick="Sesion.logout()">
-            <i class="fa-solid fa-arrow-right-from-bracket me-1"></i> Salir
-          </button>` : `
-          <a class="btn btn-hr-outline btn-sm" href="/login">Ingresar</a>
-          <a class="btn btn-hr-primary btn-sm" href="/registro">Crear cuenta</a>`}
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hrNavContent" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="hrNavContent">
+        <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-1">
+          ${links.map(l => `<li class="nav-item"><a class="nav-link ${active===l.key?'active':''}" href="${l.href}">${l.label}</a></li>`).join('')}
+        </ul>
+        <div class="nav-actions ms-lg-3 d-flex align-items-lg-center gap-2">
+          ${usuario ? `
+            <span class="text-muted small d-none d-lg-inline">
+              <i class="fa-regular fa-circle-user me-1"></i>${usuario.nombre}
+            </span>
+            <button class="btn btn-hr-outline btn-sm" onclick="Sesion.logout()">
+              <i class="fa-solid fa-arrow-right-from-bracket me-1"></i> Salir
+            </button>` : `
+            <a class="btn btn-hr-outline btn-sm" href="/login">Ingresar</a>
+            <a class="btn btn-hr-primary btn-sm" href="/registro">Crear cuenta</a>`}
+        </div>
       </div>
     </div>
   </nav>`;
@@ -96,10 +101,10 @@ function montarFooter() {
   <footer class="hr-footer">
     <div class="container d-flex flex-wrap justify-content-between gap-3">
       <div>
-        <div class="fw-bold text-white mb-1"><i class="fa-solid fa-hotel me-1" style="color:var(--hr-accent)"></i> Hotel Reservas Pro</div>
+        <div class="fw-bold text-white mb-1"><i class="fa-solid fa-hotel me-1" style="color:var(--hr-accent)"></i> BookingSoft</div>
         <small>Proyecto academico - Arquitectura en capas + Patron Builder</small>
       </div>
-      <small>&copy; ${new Date().getFullYear()} Hotel Reservas Pro</small>
+      <small>&copy; ${new Date().getFullYear()} BookingSoft</small>
     </div>
   </footer>`;
 }
