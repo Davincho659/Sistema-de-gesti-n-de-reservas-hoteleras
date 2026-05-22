@@ -99,10 +99,16 @@ function montarFooter() {
   if (!el) return;
   el.innerHTML = `
   <footer class="hr-footer">
-    <div class="container d-flex flex-wrap justify-content-between gap-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
       <div>
         <div class="fw-bold text-white mb-1"><i class="fa-solid fa-hotel me-1" style="color:var(--hr-accent)"></i> BookingSoft</div>
         <small>Proyecto academico - Arquitectura en capas + Patron Builder</small>
+        <div class="text-muted-50">
+          <small class="fw-bold d-block mb-1"><i class="fa-solid fa-code me-1"></i> Autores:</small>
+          <small class="d-block ms-3">David Velasquez Ortiz</small>
+          <small class="d-block ms-3">Jose Luis Menco Atencio</small>
+          <small class="d-block ms-3">Elizabeth Cristina Barros Adrianza</small>
+        </div>
       </div>
       <small>&copy; ${new Date().getFullYear()} BookingSoft</small>
     </div>
